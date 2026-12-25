@@ -8,9 +8,9 @@
 
 사용 중인 AI 플랫폼에 해당하는 폴더로 들어가 원하는 스킬을 선택해 사용하세요. 각 스킬 폴더 안에는 상세 기능·설치법·사용 예시가 담긴 개별 `README.md`와 바로 적용할 수 있는 `SKILL.md` 파일이 들어 있습니다.
 
-- [`gemini/`](./gemini/) — Gemini용 스킬 모음
-- [`chatgpt/`](./chatgpt/) — ChatGPT용 스킬 모음
-- [`claude/`](./claude/) — Claude용 스킬 모음
+- [`Gemini/`](./Gemini/) — Gemini용 스킬 모음
+- [`ChatGPT/`](./ChatGPT/) — ChatGPT용 스킬 모음
+- [`Claude/`](./Claude/) — Claude용 스킬 모음
 
 ## 다른 AI로 스킬 변환해서 쓰기
 
