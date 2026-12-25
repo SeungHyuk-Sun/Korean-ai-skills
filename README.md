@@ -1,2 +1,24 @@
-# Korean-ai-skills
-Curated collection of AI skills (SKILL.md) built for Korean users across Gemini, ChatGPT, and Claude. Topics: korean, ai-skills, gemini, chatgpt, claude, skill-md, prompt-engineering, workflow-automation
+# Korean AI Skills
+
+**한국인 사용자를 위해 설계된 Gemini · ChatGPT · Claude용 AI 스킬(`SKILL.md`) 모음집**입니다.
+
+한국어로 자연스럽게 논의·요청하면서도 토큰 효율적인 영문 지시문 구조나 목적에 맞는 구조화된 한국어 결과물을 얻을 수 있도록 구성했습니다.
+
+## 폴더 구성 및 사용 방법
+
+사용 중인 AI 플랫폼에 해당하는 폴더로 들어가 원하는 스킬을 선택해 사용하세요. 각 스킬 폴더 안에는 상세 기능·설치법·사용 예시가 담긴 개별 `README.md`와 바로 적용할 수 있는 `SKILL.md` 파일이 들어 있습니다.
+
+- [`gemini/`](./gemini/) — Gemini용 스킬 모음
+- [`chatgpt/`](./chatgpt/) — ChatGPT용 스킬 모음
+- [`claude/`](./claude/) — Claude용 스킬 모음
+
+## 다른 AI로 스킬 변환해서 쓰기
+
+`gemini/` 폴더에는 Gemini용 스킬·프롬프트를 **ChatGPT용**과 **Claude용**으로 각각 변환해 주는 **프롬프트 변환 스킬 2종**이 포함되어 있습니다.
+
+- 사용하려는 스킬이 `gemini/` 폴더에만 있더라도, 해당 변환 스킬 2종을 참고해 ChatGPT나 Claude 환경에 맞게 변환해서 사용하실 수 있습니다.
+- 변환 스킬 자체도 프롬프트 원문을 직접 붙여넣거나 파일로 첨부하는 방식으로 ChatGPT·Claude에서 그대로 실행할 수 있습니다.
+
+## 라이선스
+
+이 저장소의 모든 스킬은 별도 표기가 없는 한 최상위 [MIT License](./LICENSE)에 따라 배포됩니다.
