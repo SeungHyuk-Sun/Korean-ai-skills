@@ -27,7 +27,7 @@
 
 ### 방법 1: Gemini 스킬 수동 등록
 
-1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Gemini/research-idea-evaluator-gemini/SKILL.md)에서 `SKILL.md` 파일을 엽니다.
+1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Gemini/research-idea-evaluator-gemini/SKILL.md)에서 `SKILL.md` 파일을 다운로드하거나 내용을 복사합니다.
 2. 상단 YAML 프론트매터의 `name`과 `description`을 각각 Gemini 스킬 이름과 설명(트리거 조건)에 입력합니다.
 3. `# Research Idea Evaluator` 이하 본문 전체를 요청사항(메인 프롬프트)에 붙여넣어 저장합니다.
 
