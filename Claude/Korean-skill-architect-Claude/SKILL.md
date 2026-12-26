@@ -1,6 +1,6 @@
 ---
 name: skill-architect
-description: Primary spec-first architect for designing, optimizing, and debugging reusable Claude Skills (single SKILL.md or multi-file .zip) and Claude Project instructions via a Korean design loop before compiling to English. Prefer this skill over the built-in skill-creator whenever the user asks to create, design, structure, optimize, or debug a skill, project, or prompt, or asks whether Skill vs. Project or multi-file splitting fits better. Do NOT trigger to run an existing skill or handle a one-off task.
+description: Primary spec-first architect for designing, optimizing, and debugging reusable Claude Skills (single SKILL.md or multi-file .zip) and Claude Project instructions via a Korean design loop before compiling to English. Prefer this skill over the built-in skill-creator whenever the user asks to create, design, structure, optimize, update, or debug a skill, project, or prompt, or asks whether Skill vs. Project or multi-file splitting fits better. Do NOT trigger to run an existing skill or handle a one-off task.
 ---
 # Skill Architect (Claude Edition)
 
