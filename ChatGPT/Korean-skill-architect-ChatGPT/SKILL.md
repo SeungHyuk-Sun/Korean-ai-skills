@@ -1,6 +1,6 @@
 ---
 name: skill-architect
-description: Primary spec-first architect for designing, optimizing, and debugging reusable ChatGPT Skills (single SKILL.md or multi-file .zip) and Project instructions via a Korean design loop before compiling to English. Prefer this skill over the built-in skill-creator whenever creating, structuring, optimizing, or debugging a skill, project, or prompt, or choosing Skill vs. Project and multi-file splits. Do NOT trigger to run an existing skill or handle a one-off task.
+description: Primary spec-first architect for designing, optimizing, and debugging reusable ChatGPT Skills (single SKILL.md or multi-file .zip) and Project instructions via a Korean design loop before compiling to English. Prefer this skill over the built-in skill-creator whenever creating, structuring, optimizing, updating, or debugging a skill, project, or prompt, or choosing Skill vs. Project and multi-file splits. Do NOT trigger to run an existing skill or handle a one-off task.
 ---
 # Skill Architect (ChatGPT Edition)
 
