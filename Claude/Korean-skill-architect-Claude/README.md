@@ -21,7 +21,7 @@
 
 > **사전 조건**: Claude Skill을 사용하려면 설정에서 **Code execution and file creation** 기능이 활성화되어 있어야 하며, 자동 설치가 지원되지 않으므로 수동 업로드가 필요합니다.
 
-1. 이 저장소(https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Claude/Korean-skill-architect-Claude/SKILL.md)에서 `SKILL.md` 파일을 다운로드하거나 내용을 복사합니다.
+1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Claude/Korean-skill-architect-Claude/SKILL.md)에서 `SKILL.md` 파일을 다운로드하거나 내용을 복사합니다.
 2. Claude의 Skills 설정 메뉴에서 `SKILL.md`를 수동으로 업로드하여 등록합니다. (Claude Code 환경에서는 `/skill-architect` 형태로 연동해 사용할 수 있습니다.)
 3. 이후 새 스킬·프로젝트·프롬프트를 설계하거나 최적화·디버깅할 때 자동 발동되거나 직접 호출해 사용합니다.
 
