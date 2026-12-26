@@ -19,7 +19,7 @@
 
 ## 설치 및 사용 방법
 
-1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills)에서 `SKILL.md` 파일을 다운로드하거나 내용을 복사합니다.
+1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/ChatGPT/Korean-skill-architect-ChatGPT/SKILL.md)에서 `SKILL.md` 파일을 다운로드하거나 내용을 복사합니다.
 2. ChatGPT의 **Skills** 탭에서 `SKILL.md`를 업로드하여 등록합니다. (또는 ChatGPT 대화창에 `SKILL.md`를 전달한 뒤 `@skill-creator`로 패키징하여 `Install` 버튼을 클릭해 설치할 수 있습니다.)
 3. 이후 새 스킬·프로젝트·프롬프트를 설계하거나 최적화·디버깅할 때 자동 발동되거나 `@skill-architect`로 직접 호출해 사용합니다.
 
