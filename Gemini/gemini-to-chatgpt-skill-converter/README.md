@@ -31,7 +31,7 @@ Gemini 환경에 맞춰 설계되었으며(저장된 Gemini 스킬 이름 직접
 
 ### Gemini에서 사용하기 (권장 · 저장된 스킬 이름 조회 지원)
 
-1. 이 저장소(`https://github.com/[GitHub Username]/[repo-name]`)에서 `SKILL.md` 파일을 엽니다.
+1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Gemini/gemini-to-chatgpt-skill-converter/SKILL.md)에서 `SKILL.md` 파일을 엽니다.
 2. 상단 YAML 프론트매터의 `name`과 `description`을 각각 스킬 이름과 설명(트리거 조건)에 입력하고, `# Gemini to ChatGPT Skill Converter` 이하 본문을 요청사항에 붙여넣어 저장합니다. (또는 `SKILL.md`를 채팅창에 첨부해 스킬 저장을 요청합니다.)
 
 ### ChatGPT · Claude에서 사용하기 (텍스트 붙여넣기 / 파일 첨부 방식)
@@ -64,4 +64,4 @@ Gemini 환경에 맞춰 설계되었으며(저장된 Gemini 스킬 이름 직접
 
 ## 라이선스
 
-이 프로젝트는 [MIT License](./LICENSE)에 따라 배포됩니다.
+이 프로젝트는 [MIT License](../../LICENSE)에 따라 배포됩니다.
