@@ -20,7 +20,7 @@
 
 ### 방법 1: Gemini 스킬 수동 등록 (단일 `SKILL.md`)
 
-1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Gemini/Korean-skill-architect-Gemini/SKILL.md)의 `gemini/skill-architect/SKILL.md` 파일을 엽니다.
+1. [이 저장소](https://github.com/SeungHyuk-Sun/Korean-ai-skills/blob/main/Gemini/Korean-skill-architect-Gemini/SKILL.md)에서 `SKILL.md` 파일을 엽니다.
 2. 상단 YAML 프론트매터의 `name`과 `description`을 각각 스킬 이름과 설명(트리거 조건)에 입력합니다.
 3. `# Skill Architect` 이하 본문 전체를 요청사항(메인 프롬프트)에 붙여넣어 저장합니다.
 
